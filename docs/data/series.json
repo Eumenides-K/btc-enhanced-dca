@@ -3,17 +3,17 @@
     "total_records": 292,
     "latest": {
       "date": "2026-12-12",
-      "status": "failed",
-      "btc_price": 47725.9,
-      "cum_invest_usdt": 2719.2751190277,
-      "portfolio_value_usdt": 53.6542776655,
-      "pnl_usdt": -2665.6208413622,
-      "pnl_ratio": -0.9802689043,
-      "benchmark_value_usdt": 1964.2274390353,
-      "benchmark_pnl_usdt": -755.0476799924,
-      "benchmark_pnl_ratio": -0.2776650567,
-      "alpha_usdt": -1910.5731613698,
-      "alpha_ratio": -0.7026038476
+      "status": "success",
+      "btc_price": 48088.2,
+      "cum_invest_usdt": 2751.8031024385,
+      "portfolio_value_usdt": 54.061581557,
+      "pnl_usdt": -2697.7415208815,
+      "pnl_ratio": -0.9803541244,
+      "benchmark_value_usdt": 2011.6663953384,
+      "benchmark_pnl_usdt": -740.1367071001,
+      "benchmark_pnl_ratio": -0.268964268,
+      "alpha_usdt": -1957.6048137814,
+      "alpha_ratio": -0.7113898564
     }
   },
   "records": [
@@ -4093,17 +4093,17 @@
     },
     {
       "date": "2026-12-12",
-      "status": "failed",
-      "btc_price": 47725.9,
-      "cum_invest_usdt": 2719.2751190277,
-      "portfolio_value_usdt": 53.6542776655,
-      "pnl_usdt": -2665.6208413622,
-      "pnl_ratio": -0.9802689043,
-      "benchmark_value_usdt": 1964.2274390353,
-      "benchmark_pnl_usdt": -755.0476799924,
-      "benchmark_pnl_ratio": -0.2776650567,
-      "alpha_usdt": -1910.5731613698,
-      "alpha_ratio": -0.7026038476
+      "status": "success",
+      "btc_price": 48088.2,
+      "cum_invest_usdt": 2751.8031024385,
+      "portfolio_value_usdt": 54.061581557,
+      "pnl_usdt": -2697.7415208815,
+      "pnl_ratio": -0.9803541244,
+      "benchmark_value_usdt": 2011.6663953384,
+      "benchmark_pnl_usdt": -740.1367071001,
+      "benchmark_pnl_ratio": -0.268964268,
+      "alpha_usdt": -1957.6048137814,
+      "alpha_ratio": -0.7113898564
     }
   ]
 }
